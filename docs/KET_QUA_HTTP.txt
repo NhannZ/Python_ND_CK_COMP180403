@@ -1,0 +1,1 @@
+HTTP loopback: GET /health, GET /categories, POST/GET/DELETE /transactions: PASS. Dùng SQLite tạm, không phải dữ liệu thực tế.

@@ -1,0 +1,35 @@
+FINTRACK - CHẠY WEB TRÊN VS CODE (WINDOWS)
+
+1. Giải nén và mở đúng thư mục FinTrack_COMP1804 bằng File > Open Folder.
+   Thư mục này phải chứa app.py, run.py, requirements.txt, schema.sql.
+2. Terminal > New Terminal. Gõ từng dòng:
+   Get-Location
+   Test-Path .\app.py
+   Test-Path .\requirements.txt
+   Hai dòng Test-Path phải là True. Nếu False, cd vào đúng thư mục hoặc chuột phải thư mục > Open in Integrated Terminal.
+3. Cài lần đầu (Python 3.11 hoặc 3.12):
+   py -3.11 -m venv .venv
+   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+4. Chạy web + API:
+   .\.venv\Scripts\python.exe run.py
+   Web thường ở http://localhost:8501; API Swagger http://127.0.0.1:8000/docs
+   Mở URL đúng theo Terminal. Không tắt Terminal khi dùng web.
+5. Lần sau: chỉ cần mở đúng thư mục và chạy lại lệnh ở bước 4.
+   Nếu chỉ đóng tab, mở lại URL. Nếu đã tắt server thì chạy lại.
+6. Kiểm thử:
+   .\.venv\Scripts\python.exe -m unittest discover -s tests -v
+
+LỖI THƯỜNG GẶP:
+- Cannot open file / requirements.txt: sai thư mục. Kiểm tra bước 2.
+- No module named streamlit: cài requirements bằng đúng Python trong .venv.
+- py -3.11 không nhận: kiểm tra py -0p; dùng py -3.12 hoặc python -m venv .venv nếu đúng phiên bản.
+- API không kết nối: dừng run.py bằng Ctrl+C, chạy riêng hai terminal theo README.
+- Cổng 8000 đang dùng: dừng API cũ của mình hoặc đổi cổng theo README.
+- Web không thấy dữ liệu: chọn đúng nguồn (DEMO hoặc Thực tế), khoảng ngày và tháng.
+- Không cần train model: bài này phân tích thống kê, không có mô hình ML.
+- Không xóa data/fintrack.db nếu muốn giữ giao dịch.
+- Không upload DB hoặc file chi tiêu cá nhân lên GitHub.
+
+DEMO: trang 10 > tải demo.csv > chọn nguồn DEMO > upload > xác nhận > nhập.
+Chọn bộ lọc DEMO, tháng 11/2026. Dữ liệu này là giả lập, không phải dữ liệu thật.
+Để hoàn thành yêu cầu dữ liệu thực tế, nhập giao dịch thật hoặc CSV/XLSX thật đã ẩn danh.

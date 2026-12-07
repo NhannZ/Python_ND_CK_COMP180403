@@ -1,0 +1,21 @@
+test_budget_rules_and_crud (test_fintrack.FinTrackTests.test_budget_rules_and_crud) ... ok
+test_category_crud_and_restrict (test_fintrack.FinTrackTests.test_category_crud_and_restrict) ... ok
+test_category_inactive (test_fintrack.FinTrackTests.test_category_inactive) ... ok
+test_charts (test_fintrack.FinTrackTests.test_charts) ... ok
+test_crud_transaction_and_persistence (test_fintrack.FinTrackTests.test_crud_transaction_and_persistence) ... ok
+test_exports_and_escaping (test_fintrack.FinTrackTests.test_exports_and_escaping) ... ok
+test_import_atomic (test_fintrack.FinTrackTests.test_import_atomic) ... ok
+test_import_cleaning_and_invalid (test_fintrack.FinTrackTests.test_import_cleaning_and_invalid) ... ok
+test_import_demo_and_duplicate (test_fintrack.FinTrackTests.test_import_demo_and_duplicate) ... ok
+test_invalid_transaction (test_fintrack.FinTrackTests.test_invalid_transaction) ... ok
+test_no_data_exports (test_fintrack.FinTrackTests.test_no_data_exports) ... ok
+test_reopen_database (test_fintrack.FinTrackTests.test_reopen_database) ... ok
+test_search_filter (test_fintrack.FinTrackTests.test_search_filter) ... ok
+test_summary_and_category (test_fintrack.FinTrackTests.test_summary_and_category) ... ok
+test_xlsx_import (test_fintrack.FinTrackTests.test_xlsx_import) ... ok
+test_zero_and_timeline (test_fintrack.FinTrackTests.test_zero_and_timeline) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.011s
+
+OK

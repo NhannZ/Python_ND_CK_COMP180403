@@ -1,0 +1,65 @@
+﻿date,type,category,amount,payment_method,note
+2026-09-01,income,Lương,8500000,Chuyển khoản,DEMO - Thu nhập tháng
+2026-09-02,expense,Nhà ở,2500000,Chuyển khoản,DEMO - Tiền phòng
+2026-09-02,expense,Di chuyển,40000,Tiền mặt,DEMO - Di chuyển
+2026-09-04,expense,Di chuyển,60000,Chuyển khoản,DEMO - Di chuyển
+2026-09-06,expense,Di chuyển,90000,Tiền mặt,DEMO - Di chuyển
+2026-09-08,expense,Mua sắm,140000,Ví điện tử,DEMO - Mua sắm
+2026-09-10,expense,Học tập,130000,Tiền mặt,DEMO - Học tập
+2026-09-12,expense,Mua sắm,180000,Ví điện tử,DEMO - Mua sắm
+2026-09-14,expense,Mua sắm,150000,Ví điện tử,DEMO - Mua sắm
+2026-09-16,expense,Mua sắm,360000,Tiền mặt,DEMO - Mua sắm
+2026-09-18,expense,Giải trí,190000,Chuyển khoản,DEMO - Giải trí
+2026-09-20,expense,Mua sắm,210000,Ví điện tử,DEMO - Mua sắm
+2026-09-22,expense,Di chuyển,80000,Tiền mặt,DEMO - Di chuyển
+2026-09-24,expense,Ăn uống,40000,Chuyển khoản,DEMO - Ăn uống
+2026-09-26,expense,Học tập,110000,Chuyển khoản,DEMO - Học tập
+2026-09-28,expense,Di chuyển,60000,Chuyển khoản,DEMO - Di chuyển
+2026-10-01,income,Lương,9000000,Chuyển khoản,DEMO - Thu nhập tháng
+2026-10-02,expense,Nhà ở,2500000,Chuyển khoản,DEMO - Tiền phòng
+2026-10-02,expense,Giải trí,90000,Chuyển khoản,DEMO - Giải trí
+2026-10-04,expense,Học tập,90000,Ví điện tử,DEMO - Học tập
+2026-10-06,expense,Ăn uống,40000,Tiền mặt,DEMO - Ăn uống
+2026-10-08,expense,Di chuyển,40000,Tiền mặt,DEMO - Di chuyển
+2026-10-10,expense,Giải trí,240000,Tiền mặt,DEMO - Giải trí
+2026-10-12,expense,Ăn uống,60000,Chuyển khoản,DEMO - Ăn uống
+2026-10-14,expense,Giải trí,230000,Chuyển khoản,DEMO - Giải trí
+2026-10-16,expense,Mua sắm,310000,Ví điện tử,DEMO - Mua sắm
+2026-10-18,expense,Mua sắm,330000,Tiền mặt,DEMO - Mua sắm
+2026-10-20,expense,Giải trí,170000,Tiền mặt,DEMO - Giải trí
+2026-10-22,expense,Ăn uống,150000,Tiền mặt,DEMO - Ăn uống
+2026-10-24,expense,Học tập,90000,Ví điện tử,DEMO - Học tập
+2026-10-26,expense,Ăn uống,110000,Tiền mặt,DEMO - Ăn uống
+2026-10-28,expense,Mua sắm,130000,Chuyển khoản,DEMO - Mua sắm
+2026-11-01,income,Lương,9000000,Chuyển khoản,DEMO - Thu nhập tháng
+2026-11-02,expense,Nhà ở,2500000,Chuyển khoản,DEMO - Tiền phòng
+2026-11-02,expense,Di chuyển,40000,Tiền mặt,DEMO - Di chuyển
+2026-11-04,expense,Ăn uống,90000,Tiền mặt,DEMO - Ăn uống
+2026-11-06,expense,Giải trí,250000,Chuyển khoản,DEMO - Giải trí
+2026-11-08,expense,Di chuyển,90000,Chuyển khoản,DEMO - Di chuyển
+2026-11-10,expense,Ăn uống,100000,Chuyển khoản,DEMO - Ăn uống
+2026-11-12,expense,Mua sắm,240000,Chuyển khoản,DEMO - Mua sắm
+2026-11-14,expense,Mua sắm,420000,Tiền mặt,DEMO - Mua sắm
+2026-11-16,expense,Học tập,150000,Chuyển khoản,DEMO - Học tập
+2026-11-18,expense,Học tập,160000,Chuyển khoản,DEMO - Học tập
+2026-11-20,expense,Học tập,60000,Chuyển khoản,DEMO - Học tập
+2026-11-22,expense,Học tập,130000,Chuyển khoản,DEMO - Học tập
+2026-11-24,expense,Giải trí,200000,Tiền mặt,DEMO - Giải trí
+2026-11-26,expense,Di chuyển,60000,Chuyển khoản,DEMO - Di chuyển
+2026-11-28,expense,Giải trí,160000,Tiền mặt,DEMO - Giải trí
+2026-12-01,income,Lương,9500000,Chuyển khoản,DEMO - Thu nhập tháng
+2026-12-02,expense,Nhà ở,2500000,Chuyển khoản,DEMO - Tiền phòng
+2026-12-02,expense,Mua sắm,340000,Tiền mặt,DEMO - Mua sắm
+2026-12-04,expense,Di chuyển,30000,Ví điện tử,DEMO - Di chuyển
+2026-12-06,expense,Di chuyển,50000,Ví điện tử,DEMO - Di chuyển
+2026-12-08,expense,Học tập,120000,Tiền mặt,DEMO - Học tập
+2026-12-10,expense,Mua sắm,410000,Ví điện tử,DEMO - Mua sắm
+2026-12-12,expense,Mua sắm,250000,Chuyển khoản,DEMO - Mua sắm
+2026-12-14,expense,Mua sắm,340000,Ví điện tử,DEMO - Mua sắm
+2026-12-16,expense,Di chuyển,30000,Tiền mặt,DEMO - Di chuyển
+2026-12-18,expense,Mua sắm,190000,Chuyển khoản,DEMO - Mua sắm
+2026-12-20,expense,Ăn uống,80000,Tiền mặt,DEMO - Ăn uống
+2026-12-22,expense,Ăn uống,130000,Tiền mặt,DEMO - Ăn uống
+2026-12-24,expense,Học tập,200000,Chuyển khoản,DEMO - Học tập
+2026-12-26,expense,Di chuyển,80000,Chuyển khoản,DEMO - Di chuyển
+2026-12-28,expense,Ăn uống,150000,Ví điện tử,DEMO - Ăn uống
